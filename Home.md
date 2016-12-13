@@ -9,4 +9,4 @@ They are composed of machine learning resources and related artificial intellige
 You can just go to the website
 [https://off99555.github.io/machine-learning-curriculum/]
 (https://off99555.github.io/machine-learning-curriculum/)
-to start reading now!
+to start learning now!
